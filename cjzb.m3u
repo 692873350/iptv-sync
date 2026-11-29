@@ -3,7 +3,7 @@
 # ===== 卫视 =====
 
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/307/202512081329_1764320715088_H32_1080.webp",group-title="卫视",三沙卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=19e8840a703fd0eccb5633ed4c647d2f&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=8.142.213.0&SecurityKey=20261130003430&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=601af8c09ecfb276709488d1d833716d&ddCalcu=d660v11a7ax3fa388cd019de8c8f4b920776&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/ssws/50/20251127/index.m3u8?msisdn=c4aa0b581f270407d1056e2a518a681c&mdspid=&spid=600697&netType=0&sid=5910022307&pid=2028597139&timestamp=20261130020103&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=961023778&ParentNodeID=-99&assertID=5910022307&client_ip=39.103.155.149&SecurityKey=20261130020103&promotionId=&mvid=5900006777&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=12ce9d7b84eeb05988ea74a76ba9f9df&ddCalcu=f1d2v9cafex99aadb76b78a44e7eabe08589&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="",group-title="卫视",三沙卫视
 http://45.192.97.170:8880/play/11831.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="",group-title="卫视",三沙卫视
@@ -27,7 +27,7 @@ http://bztv.tvbus.cc:8081/cdnlive/ssws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="",group-title="卫视",三沙卫视
 http://sagrad.org:8181/3m1080p/ssws.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/185/202508040856_5100043384_H32_1080.webp",group-title="卫视",东方卫视
-http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=11d3af824b81719ecdf78ff65bdd8396&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261130003427&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261130003427&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e5bb987d502ad45861e061c90a1c796e&ddCalcu=ee65v9ba7bwc9a18a70d95c0126a0de41568&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=5975f879bc27dc9d9db3faad6e0213b1&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=39.103.155.149&SecurityKey=20261130020059&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1dc60f94312f663dc70b8030c2b7d102&ddCalcu=210dv1cad6w70abf29c40331028fb60673cd&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/37263.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
@@ -41,9 +41,13 @@ http://45.192.97.170:8880/play/1641.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/1855.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
+http://45.192.97.170:8880/play/1856.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/42605.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/46974.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
+http://45.192.97.170:8880/play/47417.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://fcasad.x3322.net:9901/tsfile/live/1061_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
@@ -59,15 +63,11 @@ http://45.192.97.170:8880/play/1714.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/1761.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
-http://45.192.97.170:8880/play/1856.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/42648.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
-http://45.192.97.170:8880/play/47417.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.118:1025
 #EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/186/202508051621_1754370274934_H32_1080.webp",group-title="卫视",中国农林卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/zgnlws/51/20250804/index.m3u8?msisdn=f3484e37cc4d096112459ecb59e4c2b8&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=8.142.213.0&SecurityKey=20261130003430&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=063c846d83fb84ea969098e13f04c8a1&ddCalcu=10a6v83acck48a04f63d18e38f9b08946e9a&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/zgnlws/51/20250804/index.m3u8?msisdn=9a69230e81cf332c97a5ff7ecfd67599&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261130020102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=39.103.155.149&SecurityKey=20261130020102&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6a99ec69c5eb6191e5c5b5671440b094&ddCalcu=469av09ab9k0ea4c46197c655ebb56c159e1&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="中国农林卫视" tvg-logo="",group-title="卫视",中国农林卫视
 http://45.192.97.170:8880/play/37272.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="中国农林卫视" tvg-logo="",group-title="卫视",中国农林卫视
@@ -81,11 +81,13 @@ http://bobohome.ignorelist.com:20247/migu?id=956904896
 #EXTINF:-1 tvg-id="" tvg-name="中国农林卫视" tvg-logo="",group-title="卫视",中国农林卫视
 http://175.24.134.198:1234/956904896
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/192/202607201552_1784533969668_H32_1080.webp",group-title="卫视",兵团卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=aee5cdeaa596c56f35a38124fdc98f78&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=39.103.155.149&SecurityKey=20261130003430&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2193407cc548d0b346895148743680e5&ddCalcu=52e1v09a83d64a30477c8c4514589d806b43&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=acc41c6308c54d24b5071149728891b4&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261130020103&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=8.142.213.0&SecurityKey=20261130020103&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=855c8d1ccf315187130476b3f7b9ee46&ddCalcu=6845ve5aecd98abd71fc3cbf637145013817&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
 http://45.192.97.170:8880/play/37273.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
 http://45.192.97.170:8880/play/11808.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
+http://45.192.97.170:8880/play/47419.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
 http://fcasad.x3322.net:9901/tsfile/live/1092_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
@@ -98,8 +100,6 @@ http://198.204.228.26/live/btws.m3u8
 http://by4.nty.tv189.cn/live/tm-ysbtws-4000k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
 http://45.192.97.170:8880/play/1775.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
-http://45.192.97.170:8880/play/47419.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.170:1025
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
@@ -117,7 +117,7 @@ http://sagrad.org:8181/3m1080p/btws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兵团卫视" tvg-logo="",group-title="卫视",兵团卫视
 https://liveout.btzx.com.cn/62ds9e/yil08g.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/306/202512091630_1765269008692_H32_1080.webp",group-title="卫视",北京卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=217e3794f717ecf9353c6adcffea10f2&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261130003428&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261130003428&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7208f3db1962d2a6cea0b17bcd655309&ddCalcu=9702v30a58w5fa63ddcbb17916b20da2eac6&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/bjws/51/20251127/index.m3u8?msisdn=d608fc8c992b8bfd87f6e4357413c4dd&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=8.142.213.0&SecurityKey=20261130020059&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cb52d970f09c62289dd4e6e4ee9b9185&ddCalcu=5c8bv15a92wbda99e7e04fe069ec46d2d298&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/37266.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
@@ -132,6 +132,8 @@ http://45.192.97.170:8880/play/1642.m3u8
 http://45.192.97.170:8880/play/1858.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/42607.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
+http://45.192.97.170:8880/play/47421.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://fcasad.x3322.net:9901/tsfile/live/1063_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
@@ -153,11 +155,9 @@ http://45.192.97.170:8880/play/1760.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/42650.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
-http://45.192.97.170:8880/play/47421.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.131:1025
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/164/202501231715_1658138733016_H32_1080.webp",group-title="卫视",吉林卫视
-http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=74d5ed5f874aba95059f0e82c40b771b&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=8.142.213.0&SecurityKey=20261130003429&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4df254fc1a03374a5e03dde2cf0e0e1e&ddCalcu=e41dvefa02ze5a04ffcc21ead0d33307e45a&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=f30a5f02e9a98f7d717dceb981e9b021&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261130020101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=39.103.155.149&SecurityKey=20261130020101&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7d068bcab0140230c4e4e1d5d0a88602&ddCalcu=270dv60a86z88aab0cda5bd011e440e243c0&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://45.192.97.170:8880/play/11820.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
@@ -170,6 +170,8 @@ http://45.192.97.170:8880/play/1807.m3u8
 http://45.192.97.170:8880/play/1859.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://45.192.97.170:8880/play/42608.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
+http://45.192.97.170:8880/play/47423.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://fcasad.x3322.net:9901/tsfile/live/1076_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
@@ -185,8 +187,6 @@ http://45.192.97.170:8880/play/1774.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://45.192.97.170:8880/play/42651.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
-http://45.192.97.170:8880/play/47423.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.81:1025
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226671/1.m3u8
@@ -197,7 +197,7 @@ http://bobohome.ignorelist.com:20247/migu?id=947472500
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="",group-title="卫视",吉林卫视
 http://175.24.134.198:1234/947472500
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/2200/322/852/202304081513_1677570739176_H32_1080.webp",group-title="卫视",大湾区卫视
-http://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=79b34666ff514cdde41984c024a14e9e&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261130003429&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=220669fdfbf57826c40cb27eba135b53&ddCalcu=3252vb0a56w36a19afbdef7b2fb5c70842c6&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=e0d37252416648ea48f7ceeca033abc1&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261130020101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=8.142.213.0&SecurityKey=20261130020101&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0173e7306d692dd55ea967b47dcd3fcb&ddCalcu=b0c1vf7a33wdeac7d37046bd766992aded55&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://45.192.97.170:8880/play/37260.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
@@ -225,11 +225,13 @@ http://175.24.134.198:1234/608917627
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://bztv.tvbus.cc:8081/cdnlive/nfws.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/262/202510241641_1658131953051_H32_1080.webp",group-title="卫视",宁夏卫视
-http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=6df5ec949fdfa99fb434d988910d542e&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=8.142.213.0&SecurityKey=20261130003430&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5133bac0b5f7a4ffd5ce6228ce441fdb&ddCalcu=b5d1vf3a13z4ba4aecc08b252f67eac45fdf&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=494e972eb4875315cfdf049c3af7ea7d&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261130020102&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=8.142.213.0&SecurityKey=20261130020102&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ef184280129e306f75e06763c03fe99d&ddCalcu=de9fv91ae8zf4a3208c03162796e03e0567f&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
 http://45.192.97.170:8880/play/11826.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
 http://45.192.97.170:8880/play/1811.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
+http://45.192.97.170:8880/play/47426.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
 http://fcasad.x3322.net:9901/tsfile/live/1088_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
@@ -240,8 +242,6 @@ http://mg.cttv.vip/738910535
 http://198.204.228.26/live/nxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
 http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
-http://45.192.97.170:8880/play/47426.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.166:1025
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
@@ -257,7 +257,7 @@ http://bztv.tvbus.cc:8081/cdnlive/nxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="",group-title="卫视",宁夏卫视
 http://sagrad.org:8181/3m1080p/nxws.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/2202/428/795/202107191524_2202428795_H32_1080.webp",group-title="卫视",广东卫视
-http://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=1e38e19a78f050d725bc239a9301be81&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261130003428&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261130003428&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d5382101c7174747ed041892cc42e67d&ddCalcu=dd75v63ae8a22a41c0c12c9781174407d4e7&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=176443acf965fe6cf1201e0a956fe06d&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=39.103.155.149&SecurityKey=20261130020059&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7d0db0f4fd26171f0713a6c915321eac&ddCalcu=c7adve0a1da2ba305f149fcd62a63117710f&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/37265.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
@@ -274,6 +274,8 @@ http://45.192.97.170:8880/play/1779.m3u8
 http://45.192.97.170:8880/play/42613.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/46996.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
+http://45.192.97.170:8880/play/47430.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://fcasad.x3322.net:9901/tsfile/live/1010_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
@@ -294,10 +296,8 @@ http://45.192.97.170:8880/play/1765.m3u8
 http://45.192.97.170:8880/play/42656.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/46978.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
-http://45.192.97.170:8880/play/47430.m3u8
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5500/199/408/202104022140_5100156802_H32_1080.webp",group-title="卫视",江苏卫视
-http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=d68a5f966e659c3e0648fd6528105d88&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261130003427&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=39.103.155.149&SecurityKey=20261130003427&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=71c86345318056fd08386c66c17bb981&ddCalcu=1781v9cab8bb6a7314c56361c86085368f0d&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=5975f879bc27dc9d9db3faad6e0213b1&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=8.142.213.0&SecurityKey=20261130020059&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=62ddb1b818e46b3c57fb57e37189426f&ddCalcu=f662v2da4db9ba811b7831e87e54b6fb735c&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/37264.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
@@ -315,7 +315,7 @@ http://45.192.97.170:8880/play/42615.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/46979.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
-http://45.192.97.170:8880/play/47189.m3u8
+http://45.192.97.170:8880/play/47434.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://fcasad.x3322.net:9901/tsfile/live/1060_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
@@ -335,9 +335,9 @@ http://45.192.97.170:8880/play/1763.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/42658.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
-http://45.192.97.170:8880/play/47434.m3u8
+http://45.192.97.170:8880/play/47189.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/492/202303201551_1658134104486_H32_1080.webp",group-title="卫视",江西卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=3117328c59cb6fac9532ca46f44613f5&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261130003428&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=39.103.155.149&SecurityKey=20261130003428&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2674ee3cfb89545ee068a20cde7433f6&ddCalcu=62f6v37a34y4ea7ee3dccf0b28a9856405ee&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=074e1dda0f150b6822f6c345e1649cd0&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=8.142.213.0&SecurityKey=20261130020059&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d068b40ae07e6f0f63d5c87eb5e02ff8&ddCalcu=8df0vf6a28y0bae450baee7087ce56df306f&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
 http://45.192.97.170:8880/play/37269.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
@@ -377,7 +377,7 @@ http://xhyx.gz.cn:1698/rtp/239.10.0.148:1025
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226726/1.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/316/202512310003_1766556161260_H32_1080.webp",group-title="卫视",河北卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=5e3287fd77932be2b3a4be838f6dcc5f&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261130003427&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261130003427&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b8059d8d795e6ef9980c5876575467b2&ddCalcu=2bb8v70a65c49a5d785d6779855ec60e8f99&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/hbws/51/20251225/index.m3u8?msisdn=96bb0f249b27d871e24782a10d1f0c0b&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=39.103.155.149&SecurityKey=20261130020059&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a8c1a66a6e0faf1205cca8cd5ee044bd&ddCalcu=dab8v4ca41c0aae6e65ad6ce80afcacf5102&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/37268.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
@@ -395,6 +395,8 @@ http://45.192.97.170:8880/play/1867.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/46980.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
+http://45.192.97.170:8880/play/47436.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://fcasad.x3322.net:9901/tsfile/live/1074_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://xch819.cn:7788/962042070
@@ -404,8 +406,6 @@ http://mg.cttv.vip/962042070
 http://45.192.97.170:8880/play/1683.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/1724.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
-http://45.192.97.170:8880/play/47436.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.79:1025
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
@@ -417,7 +417,7 @@ http://k.061899.xyz/k.php?id=hbws
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://bobohome.ignorelist.com:20247/migu?id=962042070
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/585/202304031400_1679994692427_H32_1080.webp",group-title="卫视",河南卫视
-http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=1c9314454641631d4fb9a6d8a3943c3c&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261130003428&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261130003428&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f47fd384a86b94cf94e220391d235637&ddCalcu=7f34v67a5fa3da23d8149a38062b29e44c9f&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=67559c12dc154f09c3b3d17e28287126&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261130020059&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ef55e8505337701483a1ee56b9b1c702&ddCalcu=2e0fv75ac5a1eab895b06553e3e717a03184&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://45.192.97.170:8880/play/11816.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
@@ -457,13 +457,11 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226687/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://k.061899.xyz/k.php?id=hnws
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/165/202501231715_1658138869802_H32_1080.webp",group-title="卫视",海南卫视
-http://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=35748b350f899bba090f8374e65f7aa5&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=8.142.213.0&SecurityKey=20261130003429&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6b91c817adc62f81472701f2c01ec8da&ddCalcu=a6dbv89ac1zeca1801c72afd1c06722f7841&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=4d3de159c46faec45c7b9341d7c5a5b1&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261130020101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=39.103.155.149&SecurityKey=20261130020101&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a7ee64fa61aee563b8cabf664d8d04c3&ddCalcu=3ac7v4ea0ezd6a84df4a6661fabeaec586b3&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://45.192.97.170:8880/play/1566.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://45.192.97.170:8880/play/1813.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
-http://45.192.97.170:8880/play/47190.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://xch819.cn:7788/947472502
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
@@ -479,6 +477,8 @@ http://45.192.97.170:8880/play/1773.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://45.192.97.170:8880/play/1870.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
+http://45.192.97.170:8880/play/47190.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.165:1025
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://xhyx.gz.cn:1698/rtp/239.11.0.172:1025
@@ -492,10 +492,8 @@ http://k.061899.xyz/k.php?id=hinws
 http://bobohome.ignorelist.com:20247/migu?id=947472502
 #EXTINF:-1 tvg-id="" tvg-name="海南卫视" tvg-logo="",group-title="卫视",海南卫视
 http://175.24.134.198:1234/947472502
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/183/202507151427_1690875420570_H32_1080.webp",group-title="卫视",海峡卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/haixiaws/51/20230724/index.m3u8?msisdn=14f2f833adcf267a32f6b4745aab40fc&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=8.142.213.0&SecurityKey=20261130003429&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bdc1aca09ad2a44421db46988b2f20bc&ddCalcu=cbbdv0ca21dfaa2cba80899a6d42bad41424&sv=10004&ct=android
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/163/202501231715_1658138615859_H32_1080.webp",group-title="卫视",湖北卫视
-http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=b36f7084ba861c1aced7d1f66bb6b726&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=39.103.155.149&SecurityKey=20261130003429&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=175a1e1ecad9e0858b8a84729556c758&ddCalcu=8157v75acay61a5e519e2c7a4d89ae80b885&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=47101f542ae8d825bae3a9fa6cc97f75&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261130020101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=8.142.213.0&SecurityKey=20261130020101&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=75d1156949fd62b42da4655f580a2fb3&ddCalcu=37b5vfda21ya1a058659f4595f6d46a2db24&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/37271.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
@@ -515,6 +513,8 @@ http://45.192.97.170:8880/play/42619.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/1636.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
+http://45.192.97.170:8880/play/47440.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://fcasad.x3322.net:9901/tsfile/live/1068_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://xch819.cn:7788/947472496
@@ -532,10 +532,8 @@ http://45.192.97.170:8880/play/1772.m3u8
 http://45.192.97.170:8880/play/42662.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/46984.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
-http://45.192.97.170:8880/play/47440.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/198/202509221600_5101043014_H32_1080.webp",group-title="卫视",辽宁卫视
-http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=28a2a034f2340a657df6676cf5ae62b4&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261130003428&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261130003428&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=89b63d13e905c855e73401a412670097&ddCalcu=7899v0ba06x73a6d21134ea910054c3875e5&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/liaoningwshd/2000/index.m3u8?msisdn=ca40ece8c01f2fd14f0de27720a9dfc9&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261130020059&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=8.142.213.0&SecurityKey=20261130020059&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c0ffbdee53eba6b1e7b74b5e68b3bb49&ddCalcu=9c40vbfabfx3babd8e6ee553be4b7ab67be1&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/37267.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
@@ -548,6 +546,8 @@ http://45.192.97.170:8880/play/1605.m3u8
 http://45.192.97.170:8880/play/1876.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/42626.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
+http://45.192.97.170:8880/play/47445.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://fcasad.x3322.net:9901/tsfile/live/1069_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
@@ -567,55 +567,13 @@ http://45.192.97.170:8880/play/1723.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/42669.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
-http://45.192.97.170:8880/play/47445.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.185:1025
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226689/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://k.061899.xyz/k.php?id=lnws
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/305/202512021827_1658131240998_H32_1080.webp",group-title="卫视",重庆卫视
-http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=7b890a57e3afd58e41079e85f9c5812d&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=39.103.155.149&SecurityKey=20261130003430&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=529b4692c310e45a47946a5c97b67280&ddCalcu=0582v29a7bl64ab67992cc53a1604e94754a&sv=10004&ct=android
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/11809.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1572.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1606.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1640.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1877.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/42627.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://fcasad.x3322.net:9901/tsfile/live/1073_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://xch819.cn:7788/738910914
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://mg.cttv.vip/738910914
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://198.204.228.26/live/cqwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://sagrad.org:8181/3m1080p/cqws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1681.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1728.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1770.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/42670.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/47446.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://xhyx.gz.cn:1698/rtp/239.10.0.205:1025
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226680/1.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/020/475/202207191732_1658131370190_H32_1080.webp",group-title="卫视",陕西卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=6678567b893892c682c02a4b35da938d&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=39.103.155.149&SecurityKey=20261130003429&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=195ba44480e12524a648ce59676fa8c9&ddCalcu=91c9v85aabkfaa6474649850eec1824562a4&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=520d23bd7a4667f1690e57dff6f50969&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261130020101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=8.142.213.0&SecurityKey=20261130020101&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f269fb44958d34ebc5b3ad51317e3415&ddCalcu=5f12v46a39kefa7b14341955d8ad33b45ecb&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://45.192.97.170:8880/play/37270.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
@@ -655,7 +613,7 @@ http://120.76.248.139/live/bfgd/4200000512.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://bztv.tvbus.cc:8081/cdnlive/snws.m3u8
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/166/202501231715_1658138545016_H32_1080.webp",group-title="卫视",青海卫视
-http://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=2631ac15a197e6c07f00f492fa933458&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=39.103.155.149&SecurityKey=20261130003429&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=db97e7b2527d2984c0713c8a91e70a88&ddCalcu=8d8bva9a07z7eae71b92a582c73d127908c4&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=3d82971fcfc687f53ae4cde81cfbfa67&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261130020101&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=8.142.213.0&SecurityKey=20261130020101&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=db5df84ba6a291f623547c264459a487&ddCalcu=7d8bv45aadz9fa58444b6a26ca7249513f26&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="青海卫视" tvg-logo="",group-title="卫视",青海卫视
 http://45.192.97.170:8880/play/11827.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="青海卫视" tvg-logo="",group-title="卫视",青海卫视
@@ -687,7 +645,49 @@ http://bztv.tvbus.cc:8081/cdnlive/qhws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="青海卫视" tvg-logo="",group-title="卫视",青海卫视
 http://sagrad.org:8181/3m1080p/qhws.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/409/202607031044_1782985894869_H32_1080.webp",group-title="卫视",黑龙江卫视
-http://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=eb56305585133bc477babdc927a95719&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=39.103.155.149&SecurityKey=20261130003430&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9034323949dd231a69b7ab4a47d60f52&ddCalcu=2950vf3a04l63ad27349a449bdad72b3916a&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/nxjj/51/20251225/index.m3u8?msisdn=3a25dd803e7bce79c6620232d38d63fc&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261130020103&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=8.142.213.0&SecurityKey=20261130020103&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4661785fafce11bdec71e02f2174c49a&ddCalcu=a496v46ac1l47a78152ffa2f0cee1171cbed&sv=10004&ct=android
+#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/183/202507151427_1690875420570_H32_1080.webp",group-title="卫视",海峡卫视
+http://gslbmgsplive.miguvideo.com/migu/kailu/haixiaws/51/20230724/index.m3u8?msisdn=14f2f833adcf267a32f6b4745aab40fc&mdspid=&spid=600717&netType=0&sid=5910022183&pid=2028597139&timestamp=20261130003429&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849119120&ParentNodeID=-99&assertID=5910022183&client_ip=8.142.213.0&SecurityKey=20261130003429&promotionId=&mvid=5900006231&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bdc1aca09ad2a44421db46988b2f20bc&ddCalcu=cbbdv0ca21dfaa2cba80899a6d42bad41424&sv=10004&ct=android
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/305/202512021827_1658131240998_H32_1080.webp",group-title="卫视",重庆卫视
+http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=7b890a57e3afd58e41079e85f9c5812d&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261130003430&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=39.103.155.149&SecurityKey=20261130003430&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=529b4692c310e45a47946a5c97b67280&ddCalcu=0582v29a7bl64ab67992cc53a1604e94754a&sv=10004&ct=android
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/11809.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1572.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1606.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1640.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1877.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/42627.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/47446.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://fcasad.x3322.net:9901/tsfile/live/1073_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://xch819.cn:7788/738910914
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://198.204.228.26/live/cqwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://sagrad.org:8181/3m1080p/cqws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1681.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1728.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1770.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/42670.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://xhyx.gz.cn:1698/rtp/239.10.0.205:1025
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226680/1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://k.061899.xyz/k.php?id=cqws
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/182/202507151427_1744624877917_H32_1080.webp",group-title="卫视",东南卫视
 http://gslbmgsplive.miguvideo.com/migu/kailu/dongnanws/51/20230724/index.m3u8?msisdn=4eb5532334087d0d7d50ada08a83c361&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261129232629&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=39.103.155.149&SecurityKey=20261129232629&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ea1cda3f0a300383ee731ad9465aae30&ddCalcu=0e3ave1aackada5a634f90daa3103073e8e3&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
@@ -705,6 +705,8 @@ http://45.192.97.170:8880/play/1854.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://45.192.97.170:8880/play/46973.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
+http://45.192.97.170:8880/play/47416.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://fcasad.x3322.net:9901/tsfile/live/1075_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://198.204.228.26/live/dnwshd.m3u8
@@ -714,8 +716,6 @@ http://sagrad.org:8181/3m1080p/dnws.m3u8
 http://by4.nty.tv189.cn/live/tm-dxdnws-4000k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://45.192.97.170:8880/play/1732.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
-http://45.192.97.170:8880/play/47416.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.77:1025
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
@@ -755,6 +755,8 @@ http://45.192.97.170:8880/play/42611.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://45.192.97.170:8880/play/1630.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
+http://45.192.97.170:8880/play/47427.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://fcasad.x3322.net:9901/tsfile/live/1062_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://198.204.228.26/live/ahwshd.m3u8
@@ -773,8 +775,6 @@ http://45.192.97.170:8880/play/42654.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://45.192.97.170:8880/play/46976.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
-http://45.192.97.170:8880/play/47427.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.146:1025
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226655/1.m3u8
@@ -789,6 +789,8 @@ http://45.192.97.170:8880/play/1875.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
 http://45.192.97.170:8880/play/42621.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
+http://45.192.97.170:8880/play/47442.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
 http://fcasad.x3322.net:9901/tsfile/live/1091_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
 http://198.204.228.26/live/gswshd.m3u8
@@ -796,8 +798,6 @@ http://198.204.228.26/live/gswshd.m3u8
 http://sagrad.org:8181/3m1080p/gsws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
 http://45.192.97.170:8880/play/42664.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
-http://45.192.97.170:8880/play/47442.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.169:1025
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="",group-title="卫视",甘肃卫视
@@ -821,6 +821,8 @@ http://45.192.97.170:8880/play/1864.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
 http://45.192.97.170:8880/play/42614.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
+http://45.192.97.170:8880/play/47431.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
 http://fcasad.x3322.net:9901/tsfile/live/1082_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
 http://198.204.228.26/live/gxwshd.m3u8
@@ -828,8 +830,6 @@ http://198.204.228.26/live/gxwshd.m3u8
 http://45.192.97.170:8880/play/1731.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
 http://45.192.97.170:8880/play/42657.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
-http://45.192.97.170:8880/play/47431.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.246:1025
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="",group-title="卫视",广西卫视
@@ -853,6 +853,8 @@ http://45.192.97.170:8880/play/1810.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
 http://45.192.97.170:8880/play/46998.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
+http://45.192.97.170:8880/play/47444.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
 http://fcasad.x3322.net:9901/tsfile/live/1071_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
 http://198.204.228.26/live/gzwshd.m3u8
@@ -864,8 +866,6 @@ http://45.192.97.170:8880/play/1729.m3u8
 http://45.192.97.170:8880/play/1771.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
 http://45.192.97.170:8880/play/46986.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
-http://45.192.97.170:8880/play/47444.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.222:1025
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="",group-title="卫视",贵州卫视
@@ -893,7 +893,7 @@ http://45.192.97.170:8880/play/42620.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/46985.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
-http://45.192.97.170:8880/play/47191.m3u8
+http://45.192.97.170:8880/play/47441.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://fcasad.x3322.net:9901/tsfile/live/1058_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
@@ -913,7 +913,7 @@ http://45.192.97.170:8880/play/1764.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/42663.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
-http://45.192.97.170:8880/play/47441.m3u8
+http://45.192.97.170:8880/play/47191.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.115:1025
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
@@ -953,8 +953,6 @@ http://45.192.97.170:8880/play/1860.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/42609.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
-http://45.192.97.170:8880/play/47188.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://fcasad.x3322.net:9901/tsfile/live/1072_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://198.204.228.26/live/scwshd.m3u8
@@ -969,6 +967,8 @@ http://45.192.97.170:8880/play/1769.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/42652.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
+http://45.192.97.170:8880/play/47188.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/47424.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.204:1025
@@ -980,8 +980,6 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226697/1.m3u8
 http://k.061899.xyz/k.php?id=scws
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/11829.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
-http://45.192.97.170:8880/play/350.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1558.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
@@ -997,6 +995,8 @@ http://45.192.97.170:8880/play/46977.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1631.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
+http://45.192.97.170:8880/play/47428.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://fcasad.x3322.net:9901/tsfile/live/1065_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://198.204.228.26/live/sdwshd.m3u8
@@ -1004,6 +1004,8 @@ http://198.204.228.26/live/sdwshd.m3u8
 http://173.208.212.130:8181/720p/sdws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://sagrad.org:8181/3m1080p/sdws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
+http://45.192.97.170:8880/play/350.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1679.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
@@ -1013,8 +1015,6 @@ http://45.192.97.170:8880/play/1768.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/42655.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
-http://45.192.97.170:8880/play/47428.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.182:1025
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226693/1.m3u8
@@ -1023,6 +1023,8 @@ http://45.192.97.170:8880/play/11832.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://45.192.97.170:8880/play/1808.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
+http://45.192.97.170:8880/play/47429.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://fcasad.x3322.net:9901/tsfile/live/1084_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://198.204.228.26/live/sxwshd.m3u8
@@ -1030,8 +1032,6 @@ http://198.204.228.26/live/sxwshd.m3u8
 http://sagrad.org:8181/3m1080p/sxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://45.192.97.170:8880/play/1689.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
-http://45.192.97.170:8880/play/47429.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.162:1025
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
@@ -1055,6 +1055,8 @@ http://45.192.97.170:8880/play/1825.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/1871.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
+http://45.192.97.170:8880/play/47439.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://fcasad.x3322.net:9901/tsfile/live/1067_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://198.204.228.26/live/szwshd.m3u8
@@ -1072,8 +1074,6 @@ http://45.192.97.170:8880/play/1766.m3u8
 http://45.192.97.170:8880/play/46983.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/46997.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
-http://45.192.97.170:8880/play/47439.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.132:1025
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
@@ -1093,6 +1093,8 @@ http://45.192.97.170:8880/play/1861.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/42610.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
+http://45.192.97.170:8880/play/47425.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://fcasad.x3322.net:9901/tsfile/live/1064_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://198.204.228.26/live/tjwshd.m3u8
@@ -1107,8 +1109,6 @@ http://45.192.97.170:8880/play/1720.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/42653.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
-http://45.192.97.170:8880/play/47425.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.181:1025
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226686/1.m3u8
@@ -1119,13 +1119,13 @@ http://bztv.tvbus.cc:8081/cdnlive/tjws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
 http://45.192.97.170:8880/play/11835.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
+http://45.192.97.170:8880/play/47432.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
 http://fcasad.x3322.net:9901/tsfile/live/1090_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
 http://198.204.228.26/live/xjws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
 http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
-http://45.192.97.170:8880/play/47432.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.168:1025
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="",group-title="卫视",新疆卫视
@@ -1141,11 +1141,11 @@ http://45.192.97.170:8880/play/11836.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://45.192.97.170:8880/play/46975.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
+http://45.192.97.170:8880/play/47422.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://fcasad.x3322.net:9901/tsfile/live/1093_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://198.204.228.26/live/xmws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
-http://45.192.97.170:8880/play/47422.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.178:1025
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
@@ -1163,6 +1163,8 @@ http://45.192.97.170:8880/play/1857.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://45.192.97.170:8880/play/42606.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
+http://45.192.97.170:8880/play/47418.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://fcasad.x3322.net:9901/tsfile/live/1081_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://198.204.228.26/live/ynwshd.m3u8
@@ -1172,8 +1174,6 @@ http://sagrad.org:8181/3m1080p/ynws.m3u8
 http://45.192.97.170:8880/play/1684.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://45.192.97.170:8880/play/42649.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
-http://45.192.97.170:8880/play/47418.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.155:1025
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
@@ -1205,6 +1205,8 @@ http://45.192.97.170:8880/play/46981.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://45.192.97.170:8880/play/1634.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
+http://45.192.97.170:8880/play/47438.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://fcasad.x3322.net:9901/tsfile/live/1059_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://198.204.228.26/live/zjwshd.m3u8
@@ -1222,16 +1224,14 @@ http://45.192.97.170:8880/play/1715.m3u8
 http://45.192.97.170:8880/play/1762.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://45.192.97.170:8880/play/42661.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
-http://45.192.97.170:8880/play/47438.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
+http://45.192.97.170:8880/play/47443.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
 http://fcasad.x3322.net:9901/tsfile/live/1089_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
 http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
 http://45.192.97.170:8880/play/1776.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
-http://45.192.97.170:8880/play/47443.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.167:1025
 #EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="",group-title="卫视",西藏卫视
@@ -1257,9 +1257,9 @@ http://45.192.97.170:8880/play/42625.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视5" tvg-logo="",group-title="卫视",贵州卫视5
 http://45.192.97.170:8880/play/42668.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="旅游卫视" tvg-logo="",group-title="卫视",旅游卫视
-http://fcasad.x3322.net:9901/tsfile/live/1087_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="" tvg-name="旅游卫视" tvg-logo="",group-title="卫视",旅游卫视
 http://45.192.97.170:8880/play/47433.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="旅游卫视" tvg-logo="",group-title="卫视",旅游卫视
+http://fcasad.x3322.net:9901/tsfile/live/1087_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="三少卫视" tvg-logo="",group-title="卫视",三少卫视
 http://fcasad.x3322.net:9901/tsfile/live/1038_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="延边卫视" tvg-logo="",group-title="卫视",延边卫视
@@ -1274,13 +1274,13 @@ http://sagrad.org:8181/3m1080p/ybws.m3u8
 # ===== 广东频道 =====
 
 #EXTINF:-1 tvg-id="" tvg-name="广东影视" tvg-logo="",group-title="广东频道",广东影视
-http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=cd8b9a429177f1195a4cd88a3ef6a523&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261130003441&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=39.103.155.149&SecurityKey=20261130003441&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b3de96518fc71831b1e824f8b168e21e&ddCalcu=eb13v2daeek89a6615b188ff4c2781e813b1&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=e185bb6e98ef7f355eaaa60199fcbb0d&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261130020118&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=8.142.213.0&SecurityKey=20261130020118&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1b0b49e03ca19c6220ae91334edb995e&ddCalcu=e15bv90a9bkb4ad9ee40333c1a91e9ac0622&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="广东影视" tvg-logo="",group-title="广东频道",广东影视
 http://fcasad.x3322.net:9901/tsfile/live/1018_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="广东影视" tvg-logo="",group-title="广东频道",广东影视
 http://xhyx.gz.cn:1698/rtp/239.10.0.127:1025
 #EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="",group-title="广东频道",广东珠江
-http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisdn=930bfb8a98400c873665416cbb36364a&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261130003437&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=39.103.155.149&SecurityKey=20261130003437&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6e9ad5fa81bedd625632f310b9a5ed10&ddCalcu=061evd9aeal5daa59fba08113bfe2d3d6652&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisdn=ee58dcbfde05495e052617c73e096c6e&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261130020111&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=8.142.213.0&SecurityKey=20261130020111&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=398659fdccd4b2cdd37dacbd10e1a19d&ddCalcu=d399v18aa6l15ae90f1ddcbccda4db723cdd&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="",group-title="广东频道",广东珠江
 http://45.192.97.170:8880/play/1547.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="",group-title="广东频道",广东珠江
@@ -1298,7 +1298,7 @@ http://xhyx.gz.cn:1698/rtp/239.10.0.121:1025
 #EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="",group-title="广东频道",广东珠江
 http://xhyx.gz.cn:1698/rtp/239.10.0.62:1025
 #EXTINF:-1 tvg-id="" tvg-name="经典香港电影" tvg-logo="",group-title="广东频道",经典香港电影
-http://gslbmgsplive.miguvideo.com/wd_r2/virtuallive/5100180869/150/index.m3u8?msisdn=585a04cb1ed62cb941d2e96869bf2ce9&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261130003441&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=8.142.213.0&SecurityKey=20261130003441&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a0da6079f5f6235446c30c05b170ca75&ddCalcu=5a70vadacab06a7017b95f05cf0632c36544&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r2/virtuallive/5100180869/150/index.m3u8?msisdn=3b200b63a7ac2e3bb2cc4740228de670&mdspid=&spid=800033&netType=0&sid=5500242089&pid=2028597139&timestamp=20261130020117&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=625703337&ParentNodeID=-99&assertID=5500242089&client_ip=39.103.155.149&SecurityKey=20261130020117&promotionId=&mvid=5100180869&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fe32c62e0199ecba8e6f6b2078ecf243&ddCalcu=3f4ev23af2bccae6827e0021b969fe6ceb8a&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="汕头新闻综合频道" tvg-logo="",group-title="广东频道",汕头新闻综合频道
 http://45.192.97.170:8880/play/1780.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="汕头新闻综合频道" tvg-logo="",group-title="广东频道",汕头新闻综合频道
@@ -1395,9 +1395,9 @@ http://fcasad.x3322.net:9901/tsfile/live/1136_1.m3u8?key=txiptv
 # ===== 少儿频道 =====
 
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通频道" tvg-logo="",group-title="少儿频道",优漫卡通频道
-http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=93da13d58443f1974a51d525532e5449&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261130003435&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=8.142.213.0&SecurityKey=20261130003435&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f583a20b1f15d642398dfafb04e4d16d&ddCalcu=df65v18ad3x4aae2400bb1ffa1f5dd869432&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=d0cf0a26480ab3fcd487c103f2c64c6c&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261130020109&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=39.103.155.149&SecurityKey=20261130020109&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=faae503c59c94afa35682f201a894732&ddCalcu=2f3av7aa4ex95a80a31c0529fc29846a5f3a&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
-http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=356c4972d6035bee25665b492a598170&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261130003443&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=8.142.213.0&SecurityKey=20261130003443&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a989a9f447969de11592504e66eef6ff&ddCalcu=faf9v68af9beaae96f64e4470956299d5e11&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=a94770ac0b8afe31bc2786748e0fdfca&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261130020120&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=8.142.213.0&SecurityKey=20261130020120&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a20ae38c486d842a88ee315b978e6e32&ddCalcu=2a32ve0a6abeea83789cb458163de8e4828a&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://xch819.cn:7788/614952364
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
@@ -1410,6 +1410,8 @@ http://sagrad.org:8181/3m1080p/gdjjkt.m3u8
 http://fcasad.x3322.net:9901/tsfile/live/1053_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://45.192.97.170:8880/play/42629.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
+http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=356c4972d6035bee25665b492a598170&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261130003443&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=8.142.213.0&SecurityKey=20261130003443&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a989a9f447969de11592504e66eef6ff&ddCalcu=faf9v68af9beaae96f64e4470956299d5e11&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=3a95d530fc2f2bfd165a37b05572f9a7&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261129232646&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=39.103.155.149&SecurityKey=20261129232646&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e72cfae1c01bf7d92a2692cad22eca7b&ddCalcu=be77va2accbefa2a2ed1acc0219b6f27ad29&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
@@ -1425,11 +1427,13 @@ http://45.192.97.170:8880/play/374.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://45.192.97.170:8880/play/42672.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="经典动画大集合" tvg-logo="",group-title="少儿频道",经典动画大集合
-http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=fe1f6177bddc67d74b421fac1a8494cc&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261130003443&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=8.142.213.0&SecurityKey=20261130003443&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=52d68f7904e5fc69627f942863dbfbf3&ddCalcu=35f2vbdaf6ab8adf376980244e95ff7c2669&sv=10004&ct=android
+http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=32a769a90c5ed949f6569e011c0dd7b8&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261130020120&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=39.103.155.149&SecurityKey=20261130020120&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=91115c0c430ae61272d047cea69d2129&ddCalcu=9921v11a21ad5a9c60ace4c3704a0ed62172&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="经典动画大集合" tvg-logo="",group-title="少儿频道",经典动画大集合
 http://xch819.cn:7788/629942219
 #EXTINF:-1 tvg-id="" tvg-name="经典动画大集合" tvg-logo="",group-title="少儿频道",经典动画大集合
 http://mg.cttv.vip/629942219
+#EXTINF:-1 tvg-id="" tvg-name="经典动画大集合" tvg-logo="",group-title="少儿频道",经典动画大集合
+http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=fe1f6177bddc67d74b421fac1a8494cc&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261130003443&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=8.142.213.0&SecurityKey=20261130003443&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=52d68f7904e5fc69627f942863dbfbf3&ddCalcu=35f2vbdaf6ab8adf376980244e95ff7c2669&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="经典动画大集合" tvg-logo="",group-title="少儿频道",经典动画大集合
 http://gslbmgsplive.miguvideo.com/migu/kailu/jingdiandonghua/51/20250514/index.m3u8?msisdn=51277e71c3f810f17ccf298eaa7b009b&mdspid=&spid=699004&netType=0&sid=5500315652&pid=2028597139&timestamp=20261129232646&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=629942219&ParentNodeID=-99&assertID=5500315652&client_ip=39.103.155.149&SecurityKey=20261129232646&promotionId=&mvid=5101034205&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7d9f1529a6b2eb18e9a45a097a7f7154&ddCalcu=475dv19a7faf1a75a2799a06ab524eab91e8&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="经典动画大集合" tvg-logo="",group-title="少儿频道",经典动画大集合
@@ -1457,6 +1461,8 @@ http://xhyx.gz.cn:1698/rtp/239.20.0.162:2122
 #EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
 http://fcasad.x3322.net:9901/tsfile/live/1055_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://45.192.97.170:8880/play/381.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
 http://45.192.97.170:8880/play/42631.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226674/1.m3u8
@@ -1464,8 +1470,6 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226674/1.m3u8
 http://sagrad.org:8181/3m1080p/hnjykt.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
 http://xhyx.gz.cn:1698/rtp/239.10.0.173:1025
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
-http://45.192.97.170:8880/play/381.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
 http://45.192.97.170:8880/play/1693.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
@@ -1502,6 +1506,8 @@ http://198.204.228.26/live/ymkt.m3u8
 http://sagrad.org:8181/3m1080p/ymkt.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
 http://45.192.97.170:8880/play/11803.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
+http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=93da13d58443f1974a51d525532e5449&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261130003435&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=8.142.213.0&SecurityKey=20261130003435&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f583a20b1f15d642398dfafb04e4d16d&ddCalcu=df65v18ad3x4aae2400bb1ffa1f5dd869432&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
 http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=b06160bd7440e04394245aa30bf1709c&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261129232636&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=39.103.155.149&SecurityKey=20261129232636&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=586ccda76065572c435cbebaf68a5674&ddCalcu=4578v66a5cxaca8d6af7a6b0e6b5c557324c&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
@@ -1557,9 +1563,9 @@ https://live.ottiptv.cc/douyu/9742136
 #EXTINF:-1 tvg-id="" tvg-name="动画大师姐" tvg-logo="",group-title="少儿频道",动画大师姐
 http://45.192.97.170:8880/play/11645.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="漫尼动画" tvg-logo="",group-title="少儿频道",漫尼动画
-http://45.192.97.170:8880/play/11590.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="漫尼动画" tvg-logo="",group-title="少儿频道",漫尼动画
 https://live.ottiptv.cc/douyu/10364790
+#EXTINF:-1 tvg-id="" tvg-name="漫尼动画" tvg-logo="",group-title="少儿频道",漫尼动画
+http://45.192.97.170:8880/play/11590.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="米粒儿动漫" tvg-logo="",group-title="少儿频道",米粒儿动漫
 https://live.ottiptv.cc/douyu/9445279
 #EXTINF:-1 tvg-id="" tvg-name="米粒儿动漫" tvg-logo="",group-title="少儿频道",米粒儿动漫
