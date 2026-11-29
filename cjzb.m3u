@@ -49,8 +49,6 @@ http://fcasad.x3322.net:9901/tsfile/live/1075_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://xch819.cn:7788/849116810
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
-http://mg.cttv.vip/849116810
-#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://198.204.228.26/live/dnwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://sagrad.org:8181/3m1080p/dnws.m3u8
@@ -66,6 +64,8 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226670/1.m3u8
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226675/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
 http://k.061899.xyz/k.php?id=dnws
+#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="",group-title="卫视",东南卫视
+http://bobohome.ignorelist.com:20247/migu?id=849116810
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/185/202508040856_5100043384_H32_1080.webp",group-title="卫视",东方卫视
 http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=9c6dbe493541cf868eecda685d2b5d01&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261130053342&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=8.142.213.0&SecurityKey=20261130053342&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=03d275f5e84e344a886f6ae2d5d96731&ddCalcu=1033v7da62w97ad55fd52ee8a46ef364848a&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
@@ -78,6 +78,8 @@ http://45.192.97.170:8880/play/1554.m3u8
 http://45.192.97.170:8880/play/1609.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/1641.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
+http://45.192.97.170:8880/play/1674.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/1855.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
@@ -96,8 +98,6 @@ http://xch819.cn:7788/651632648
 http://mg.cttv.vip/651632648
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://198.204.228.26/live/dfwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
-http://45.192.97.170:8880/play/1674.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
 http://45.192.97.170:8880/play/1714.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="",group-title="卫视",东方卫视
@@ -169,6 +169,8 @@ http://45.192.97.170:8880/play/1588.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/1642.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
+http://45.192.97.170:8880/play/1673.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/1858.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/47713.m3u8
@@ -186,8 +188,6 @@ http://198.204.228.26/live/bjwshd.m3u8
 http://173.208.212.130:8181/720p/bjws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://sagrad.org:8181/3m1080p/bjws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
-http://45.192.97.170:8880/play/1673.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
 http://45.192.97.170:8880/play/1713.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="",group-title="卫视",北京卫视
@@ -243,6 +243,8 @@ http://45.192.97.170:8880/play/37260.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://45.192.97.170:8880/play/11824.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
+http://45.192.97.170:8880/play/369.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://8.138.7.223/tv/dwq.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://xch819.cn:7788/608917627
@@ -250,8 +252,6 @@ http://xch819.cn:7788/608917627
 http://mg.cttv.vip/608917627
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://198.204.228.26/live/nfws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
-http://45.192.97.170:8880/play/369.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.135:1025
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="",group-title="卫视",大湾区卫视
@@ -309,6 +309,8 @@ http://45.192.97.170:8880/play/1596.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/1627.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
+http://45.192.97.170:8880/play/1677.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/1865.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/47721.m3u8
@@ -329,8 +331,6 @@ http://198.204.228.26/live/jswshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/334.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
-http://45.192.97.170:8880/play/1677.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/1716.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="",group-title="卫视",江苏卫视
 http://45.192.97.170:8880/play/1763.m3u8
@@ -346,6 +346,8 @@ http://45.192.97.170:8880/play/11822.m3u8
 http://45.192.97.170:8880/play/1562.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
 http://45.192.97.170:8880/play/1597.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
+http://45.192.97.170:8880/play/1688.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
 http://45.192.97.170:8880/play/1809.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
@@ -364,8 +366,6 @@ http://198.204.228.26/live/jxwshd.m3u8
 http://sagrad.org:8181/3m1080p/jxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
 http://by4.nty.tv189.cn/live/tm-ysjxws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
-http://45.192.97.170:8880/play/1688.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
 http://45.192.97.170:8880/play/1726.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="",group-title="卫视",江西卫视
@@ -389,6 +389,8 @@ http://45.192.97.170:8880/play/1563.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/1598.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
+http://45.192.97.170:8880/play/1683.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/1803.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/1867.m3u8
@@ -403,7 +405,7 @@ http://xch819.cn:7788/962042070
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://mg.cttv.vip/962042070
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
-http://45.192.97.170:8880/play/1683.m3u8
+http://198.204.228.26/live/hewshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://45.192.97.170:8880/play/1724.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
@@ -414,8 +416,6 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226684/1.m3u8
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226665/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
 http://k.061899.xyz/k.php?id=hbws
-#EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="",group-title="卫视",河北卫视
-http://bobohome.ignorelist.com:20247/migu?id=962042070
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/585/202304031400_1679994692427_H32_1080.webp",group-title="卫视",河南卫视
 http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=3a771b9ef34891318b6e2ab79658b75d&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261130053342&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=8.142.213.0&SecurityKey=20261130053342&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d5ca4b639a312cd246a268636a5a2ec7&ddCalcu=7dc5veca2aaa4a5ba663396a836122ac6d42&sv=10004&ct=android
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
@@ -427,6 +427,8 @@ http://45.192.97.170:8880/play/1599.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://45.192.97.170:8880/play/1637.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
+http://45.192.97.170:8880/play/1682.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://45.192.97.170:8880/play/1804.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://45.192.97.170:8880/play/1868.m3u8
@@ -436,8 +438,6 @@ http://45.192.97.170:8880/play/47723.m3u8
 http://xch819.cn:7788/790187291
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://mg.cttv.vip/790187291
-#EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
-http://45.192.97.170:8880/play/1682.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
 http://45.192.97.170:8880/play/1725.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="",group-title="卫视",河南卫视
@@ -507,6 +507,8 @@ http://45.192.97.170:8880/play/1602.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/1629.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
+http://45.192.97.170:8880/play/1685.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/1806.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/1872.m3u8
@@ -524,8 +526,6 @@ http://xch819.cn:7788/947472496
 http://mg.cttv.vip/947472496
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://198.204.228.26/live/hbwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
-http://45.192.97.170:8880/play/1685.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
 http://45.192.97.170:8880/play/1730.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="",group-title="卫视",湖北卫视
@@ -545,6 +545,8 @@ http://45.192.97.170:8880/play/1571.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/1605.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
+http://45.192.97.170:8880/play/1690.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/1876.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/47732.m3u8
@@ -562,8 +564,6 @@ http://198.204.228.26/live/lnwshd.m3u8
 http://sagrad.org:8181/3m1080p/lnws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://by4.nty.tv189.cn/live/tm-dxlnws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
-http://45.192.97.170:8880/play/1690.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
 http://45.192.97.170:8880/play/1723.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="",group-title="卫视",辽宁卫视
@@ -585,6 +585,8 @@ http://45.192.97.170:8880/play/1606.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
 http://45.192.97.170:8880/play/1640.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
+http://45.192.97.170:8880/play/1681.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
 http://45.192.97.170:8880/play/1877.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
 http://45.192.97.170:8880/play/47733.m3u8
@@ -602,8 +604,6 @@ http://198.204.228.26/live/cqwshd.m3u8
 http://sagrad.org:8181/3m1080p/cqws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
 http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
-http://45.192.97.170:8880/play/1681.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
 http://45.192.97.170:8880/play/1728.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="",group-title="卫视",重庆卫视
@@ -623,6 +623,8 @@ http://45.192.97.170:8880/play/11830.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://45.192.97.170:8880/play/1595.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
+http://45.192.97.170:8880/play/1687.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://45.192.97.170:8880/play/1878.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://fcasad.x3322.net:9901/tsfile/live/1083_1.m3u8?key=txiptv
@@ -636,8 +638,6 @@ http://198.204.228.26/live/snwshd.m3u8
 http://sagrad.org:8181/3m1080p/snws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
-http://45.192.97.170:8880/play/1687.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
 http://45.192.97.170:8880/play/52650.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="",group-title="卫视",陕西卫视
@@ -699,6 +699,8 @@ http://45.192.97.170:8880/play/1594.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/1632.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
+http://45.192.97.170:8880/play/1675.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/1779.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/47719.m3u8
@@ -716,8 +718,6 @@ http://198.204.228.26/live/gdwshd.m3u8
 http://45.192.97.170:8880/play/37265.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/364.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
-http://45.192.97.170:8880/play/1675.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
 http://45.192.97.170:8880/play/1718.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="",group-title="卫视",广东卫视
@@ -745,6 +745,8 @@ http://45.192.97.170:8880/play/1592.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://45.192.97.170:8880/play/1628.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
+http://45.192.97.170:8880/play/1672.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://45.192.97.170:8880/play/1862.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://45.192.97.170:8880/play/47717.m3u8
@@ -760,8 +762,6 @@ http://198.204.228.26/live/ahwshd.m3u8
 http://173.208.212.130:8181/720p/ahws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://sagrad.org:8181/3m1080p/ahws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
-http://45.192.97.170:8880/play/1672.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
 http://45.192.97.170:8880/play/1721.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="",group-title="卫视",安徽卫视
@@ -885,6 +885,8 @@ http://45.192.97.170:8880/play/1589.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/1644.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
+http://45.192.97.170:8880/play/1676.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/1873.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/47726.m3u8
@@ -905,10 +907,6 @@ http://173.208.212.130:8181/1080p/hnws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://sagrad.org:8181/3m1080p/hnws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
-http://gd.wsd.gd.cn:1698/hls/35/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
-http://45.192.97.170:8880/play/1676.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/1717.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://45.192.97.170:8880/play/1764.m3u8
@@ -916,14 +914,16 @@ http://45.192.97.170:8880/play/1764.m3u8
 http://45.192.97.170:8880/play/47769.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.115:1025
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="",group-title="卫视",湖南卫视
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226698/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
 http://45.192.97.170:8880/play/11825.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
+http://45.192.97.170:8880/play/1692.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
 http://fcasad.x3322.net:9901/tsfile/live/1085_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
 http://198.204.228.26/live/nmgws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
-http://45.192.97.170:8880/play/1692.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
 http://45.192.97.170:8880/play/52623.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="",group-title="卫视",内蒙古卫视
@@ -945,6 +945,8 @@ http://45.192.97.170:8880/play/1590.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/1638.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
+http://45.192.97.170:8880/play/1680.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/1815.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/1860.m3u8
@@ -958,8 +960,6 @@ http://fcasad.x3322.net:9901/tsfile/live/1072_1.m3u8?key=txiptv
 http://198.204.228.26/live/scwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://sagrad.org:8181/3m1080p/scws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
-http://45.192.97.170:8880/play/1680.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
 http://45.192.97.170:8880/play/1727.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="",group-title="卫视",四川卫视
@@ -979,11 +979,11 @@ http://k.061899.xyz/k.php?id=scws
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/11829.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
-http://45.192.97.170:8880/play/350.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1558.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1593.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
+http://45.192.97.170:8880/play/1679.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1802.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
@@ -1005,7 +1005,7 @@ http://173.208.212.130:8181/720p/sdws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://sagrad.org:8181/3m1080p/sdws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
-http://45.192.97.170:8880/play/1679.m3u8
+http://45.192.97.170:8880/play/350.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
 http://45.192.97.170:8880/play/1722.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="",group-title="卫视",山东卫视
@@ -1019,6 +1019,8 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226693/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://45.192.97.170:8880/play/11832.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
+http://45.192.97.170:8880/play/1689.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://45.192.97.170:8880/play/1808.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://45.192.97.170:8880/play/52632.m3u8
@@ -1029,10 +1031,6 @@ http://198.204.228.26/live/sxwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://sagrad.org:8181/3m1080p/sxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
-http://gd.wsd.gd.cn:1698/hls/83/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
-http://45.192.97.170:8880/play/1689.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.162:1025
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226704/1.m3u8
@@ -1042,6 +1040,8 @@ http://k.061899.xyz/k.php?id=sxiws
 http://120.76.248.139/live/bfgd/4200000109.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
 http://bztv.tvbus.cc:8081/cdnlive/sxws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="",group-title="卫视",山西卫视
+http://gd.wsd.gd.cn:1698/hls/83/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/11833.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
@@ -1050,6 +1050,8 @@ http://45.192.97.170:8880/play/1567.m3u8
 http://45.192.97.170:8880/play/1601.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/1633.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
+http://45.192.97.170:8880/play/1678.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/1825.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
@@ -1065,10 +1067,6 @@ http://173.208.212.130:8181/720p/szws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://sagrad.org:8181/3m1080p/szws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
-http://gd.wsd.gd.cn:1698/hls/39/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
-http://45.192.97.170:8880/play/1678.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/1719.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://45.192.97.170:8880/play/1766.m3u8
@@ -1082,12 +1080,16 @@ http://xhyx.gz.cn:1698/rtp/239.10.0.132:1025
 http://nn.7x9d.cn/深圳最新.php?id=szws4k
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226688/1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="",group-title="卫视",深圳卫视
+http://k.061899.xyz/k.php?id=szws
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/11834.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/1556.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/1591.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
+http://45.192.97.170:8880/play/1686.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/1861.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
@@ -1102,8 +1104,6 @@ http://198.204.228.26/live/tjwshd.m3u8
 http://173.208.212.130:8181/720p/tjws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://sagrad.org:8181/3m1080p/tjws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
-http://45.192.97.170:8880/play/1686.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
 http://45.192.97.170:8880/play/1720.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="",group-title="卫视",天津卫视
@@ -1147,8 +1147,6 @@ http://fcasad.x3322.net:9901/tsfile/live/1093_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://198.204.228.26/live/xmws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
-http://gd.wsd.gd.cn:1698/hls/85/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://xhyx.gz.cn:1698/rtp/239.10.0.178:1025
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226695/1.m3u8
@@ -1156,10 +1154,14 @@ http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226695/1.m3u8
 http://bztv.tvbus.cc:8081/cdnlive/xmws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
 http://sagrad.org:8181/3m1080p/xmws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="",group-title="卫视",厦门卫视
+http://gd.wsd.gd.cn:1698/hls/85/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://45.192.97.170:8880/play/11837.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://45.192.97.170:8880/play/1576.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
+http://45.192.97.170:8880/play/1684.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://45.192.97.170:8880/play/1857.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
@@ -1172,8 +1174,6 @@ http://fcasad.x3322.net:9901/tsfile/live/1081_1.m3u8?key=txiptv
 http://198.204.228.26/live/ynwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://sagrad.org:8181/3m1080p/ynws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
-http://45.192.97.170:8880/play/1684.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
 http://45.192.97.170:8880/play/47755.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="",group-title="卫视",云南卫视
@@ -1197,6 +1197,8 @@ http://45.192.97.170:8880/play/1600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://45.192.97.170:8880/play/1639.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
+http://45.192.97.170:8880/play/1671.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://45.192.97.170:8880/play/1869.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://45.192.97.170:8880/play/11749.m3u8
@@ -1218,8 +1220,6 @@ http://173.208.212.130:8181/720p/zjws.m3u8
 http://sagrad.org:8181/3m1080p/zjws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
-http://45.192.97.170:8880/play/1671.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
 http://45.192.97.170:8880/play/1715.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="",group-title="卫视",浙江卫视
@@ -1276,26 +1276,6 @@ http://xhyx.gz.cn:1698/rtp/239.20.0.51:3216
 http://120.76.248.139/live/bfgd/4200000117.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="延边卫视" tvg-logo="",group-title="卫视",延边卫视
 http://sagrad.org:8181/3m1080p/ybws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="卫视",优漫卡通
-http://gd.wsd.gd.cn:1698/hls/90/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="卡酷少儿" tvg-logo="",group-title="卫视",卡酷少儿
-http://gd.wsd.gd.cn:1698/hls/87/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="卫视",金鹰卡通
-http://fcasad.x3322.net:9901/tsfile/live/1055_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="卫视",金鹰卡通
-http://45.192.97.170:8880/play/47737.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="卫视",金鹰卡通
-http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226674/1.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="卫视",嘉佳卡通
-http://gd.wsd.gd.cn:1698/hls/88/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="中国教育" tvg-logo="",group-title="卫视",中国教育
-http://by4.nty.tv189.cn/live/tm-yszgjy1-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CETV-2" tvg-logo="",group-title="卫视",CETV-2
-http://by4.nty.tv189.cn/live/tm-yszgjy2-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CETV-4" tvg-logo="",group-title="卫视",CETV-4
-http://by4.nty.tv189.cn/live/tm-yszgjy4-4000k.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="山东教育" tvg-logo="",group-title="卫视",山东教育
-http://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
 
 # ===== 广东频道 =====
 
@@ -1443,6 +1423,8 @@ http://fcasad.x3322.net:9901/tsfile/live/1053_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://45.192.97.170:8880/play/47735.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
+http://gd.wsd.gd.cn:1698/hls/88/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://k.061899.xyz/k.php?id=jjkt
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="",group-title="少儿频道",嘉佳卡通
 http://bobohome.ignorelist.com:20247/migu?id=614952364
@@ -1475,6 +1457,8 @@ http://sagrad.org:8181/3m1080p/btvkk.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="",group-title="少儿频道",北京卡酷少儿
 http://45.192.97.170:8880/play/11805.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="",group-title="少儿频道",北京卡酷少儿
+http://gd.wsd.gd.cn:1698/hls/87/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="",group-title="少儿频道",北京卡酷少儿
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226677/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="",group-title="少儿频道",北京卡酷少儿
 http://k.061899.xyz/k.php?id=bjkk
@@ -1482,6 +1466,22 @@ http://k.061899.xyz/k.php?id=bjkk
 http://xhyx.gz.cn:1698/rtp/239.10.0.172:1025
 #EXTINF:-1 tvg-id="" tvg-name="北京卡酷少儿" tvg-logo="",group-title="少儿频道",北京卡酷少儿
 http://xhyx.gz.cn:1698/rtp/239.20.0.162:2122
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://fcasad.x3322.net:9901/tsfile/live/1055_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://45.192.97.170:8880/play/1693.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://45.192.97.170:8880/play/47737.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226674/1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://sagrad.org:8181/3m1080p/hnjykt.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://xhyx.gz.cn:1698/rtp/239.10.0.173:1025
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://45.192.97.170:8880/play/381.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
+http://45.192.97.170:8880/play/47780.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="哈哈炫动" tvg-logo="",group-title="少儿频道",哈哈炫动
 http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226703/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="哈哈炫动" tvg-logo="",group-title="少儿频道",哈哈炫动
@@ -1515,6 +1515,8 @@ http://sagrad.org:8181/3m1080p/ymkt.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
 http://45.192.97.170:8880/play/11803.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
+http://gd.wsd.gd.cn:1698/hls/90/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
 http://bobohome.ignorelist.com:20247/migu?id=626064703
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="",group-title="少儿频道",优漫卡通
 http://175.24.134.198:1234/626064703
@@ -1527,21 +1529,13 @@ http://198.204.228.26/live/gdtvs5.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东少儿" tvg-logo="",group-title="少儿频道",广东少儿
 http://fcasad.x3322.net:9901/tsfile/live/1019_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="" tvg-name="广东少儿" tvg-logo="",group-title="少儿频道",广东少儿
+http://gd.wsd.gd.cn:1698/hls/17/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广东少儿" tvg-logo="",group-title="少儿频道",广东少儿
 http://xhyx.gz.cn:1698/rtp/239.10.0.128:1025
 #EXTINF:-1 tvg-id="" tvg-name="广东少儿" tvg-logo="",group-title="少儿频道",广东少儿
 http://45.192.97.170:8880/play/373.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西少儿家庭" tvg-logo="",group-title="少儿频道",江西少儿家庭
 http://198.204.228.26/live/jxtv6.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
-http://45.192.97.170:8880/play/381.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
-http://sagrad.org:8181/3m1080p/hnjykt.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
-http://xhyx.gz.cn:1698/rtp/239.10.0.173:1025
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
-http://45.192.97.170:8880/play/1693.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金鹰卡通" tvg-logo="",group-title="少儿频道",金鹰卡通
-http://45.192.97.170:8880/play/47780.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="猫和老鼠" tvg-logo="",group-title="少儿频道",猫和老鼠
 http://footyun.top:35455/huya/11352879
 #EXTINF:-1 tvg-id="" tvg-name="哆啦A梦" tvg-logo="",group-title="少儿频道",哆啦A梦
@@ -1672,3 +1666,7 @@ http://45.192.97.170:8880/play/1949.m3u8
 http://45.192.97.170:8880/play/1951.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="福建少儿" tvg-logo="",group-title="少儿频道",福建少儿
 http://45.192.97.170:8880/play/52193.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="成都少儿频道" tvg-logo="",group-title="少儿频道",成都少儿频道
+https://cdn1.cditv.cn/cdtv6high/CDTV6High.flv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="深圳少儿" tvg-logo="",group-title="少儿频道",深圳少儿
+http://gd.wsd.gd.cn:1698/hls/72/index.m3u8
