@@ -1,0 +1,23 @@
+name: ysp-proxy-test
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 下载脚本
+        run: curl -k -s "https://45.192.97.170:38505/down/13o2un1MK8Fi.py" -o ysp.py && wc -c ysp.py
+      - name: 起代理
+        run: |
+          nohup python3 ysp.py 8767 --no-engine > proxy.log 2>&1 &
+          sleep 25
+          echo "=== 启动日志 ==="
+          tail -20 proxy.log
+      - name: 抓东南卫视 m3u8
+        run: |
+          curl -s --max-time 30 http://127.0.0.1:8767/dnws.m3u8 -o dnws.m3u8
+          echo "m3u8 size=$(wc -c < dnws.m3u8)"
+          head -8 dnws.m3u8
+      - name: 下载 ts 验证
+        run: |
+          TS=$(grep -m1 "\\.ts" dnws.m3u8 || true)
+          if [ -n "$TS" ]; then curl -s -o seg.ts "$TS" -w 'ts http=%{http_code} size=%{size_download}\n'; else echo "no ts line"; fi
